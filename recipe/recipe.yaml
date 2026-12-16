@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 12.3.1
+  version: "12.3.2"
   python_min: '3.12'
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/mitmproxy/mitmproxy/archive/v${{ version }}.tar.gz
-  sha256: 699d61561cf20f374fd654a30afc0e82af609976b1f589c42e1809210eb6f89b
+  sha256: dcc0d7ab18a4b20167fcf5043d5a91eda2da1def54ef6c929262fe81a6a550c6
 
 build:
   number: 0
@@ -31,22 +31,22 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - aioquic >=1.2.0,<=1.2.0
+    - aioquic >=1.9.3,<=1.9.3
     - argon2-cffi >=23.1.0,<=25.1.0
-    - asgiref >=3.2.10,<=3.12.1
+    - asgiref >=3.2.10,<=3.13.0
     # upstream: python_version < '3.14'; conda-forge ships a no-op stub for newer Pythons
     - backports.zstd >=1.7.0,<=1.7.0
     - bcrypt >=5.0.0,<=5.0.0
     - brotli-python >=1.2.1,<=1.2.1
     - certifi >=2026.10.19
-    - cryptography >=42.0,<=50.0.2
+    - cryptography >=43.0,<=50.0.2
     - flask >=3.0,<=3.1.3
     - h11 >=0.16.0,<=0.16.0
     - h2 >=4.3.0,<=4.4.1
     - hyperframe >=6.0,<=6.1.0
     - kaitaistruct >=0.10,<=0.11
     - ldap3 >=2.8,<=2.9.1
-    - mitmproxy-rs >=0.12.15,<0.13
+    - mitmproxy-rs >=0.12.16,<0.13
     - if: win
       then:
         - __win
@@ -59,10 +59,10 @@ requirements:
     - pyperclip >=1.9.0,<=1.11.0
     - ruamel.yaml >=0.18.10,<=0.19.1
     - sortedcontainers >=2.3,<=2.4.0
-    - tornado >=6.5.0,<=6.5.10
+    - tornado >=6.5.0,<=6.6.1
     # upstream: python_version < '3.13'
     - typing_extensions >=4.13.2,<=4.16.0
-    - urwid >=2.6.14,<=4.0.13
+    - urwid >=2.6.14,<=4.2.5
     - wsproto >=1.0,<=1.3.2
     - publicsuffix2 >=2.20190812,<=2.20191221
 
