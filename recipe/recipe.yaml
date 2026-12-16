@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 12.3.1
+  version: "12.3.2"
   python_min: '3.12'
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/mitmproxy/mitmproxy/archive/v${{ version }}.tar.gz
-  sha256: 699d61561cf20f374fd654a30afc0e82af609976b1f589c42e1809210eb6f89b
+  sha256: dcc0d7ab18a4b20167fcf5043d5a91eda2da1def54ef6c929262fe81a6a550c6
 
 build:
   number: 0
